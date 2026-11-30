@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Catalog](https://img.shields.io/badge/catalog-3801-2563eb)
-![Verified](https://img.shields.io/badge/verified-3009-16a34a)
+![Verified](https://img.shields.io/badge/verified-3010-16a34a)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
 **English** | [简体中文](README.md) | [🌐 Website](https://deepseekharnessplugins.com)
@@ -11,7 +11,7 @@
 
 DeepSeek Harness is in **Developer Preview** and uses Cordis' “Everything is a plugin” architecture. A DSH profile composes bundles; external extensions commonly declare their loading mechanism through a `dsh` field in `package.json` and a patch file.[1] [2] Test every installation against your own DSH release before relying on it.
 
-**Snapshot: 2026-11-30.** This edition's main directory includes **3009 verified plugins and skills whose source or install manifests were inspected**, organized into 22 capability categories (aligned with the companion site [deepseekharnessplugins.com](https://deepseekharnessplugins.com)); the full listing is split into 22 category pages under [`docs/categories/`](docs/categories/). Plus a **full aggregated catalog — [`CATALOG.md`](CATALOG.md), 3,801 repositories** — merged and deduplicated from GitHub search and several community directories. **Aggregation is not an installation, compatibility, maintenance, or security certification**; only the verified subset enters the main directory, with evidence in [data/verified-plugins.csv](data/verified-plugins.csv) and [data/audit-results.csv](data/audit-results.csv).[3]
+**Snapshot: 2026-11-30.** This edition's main directory includes **3010 verified plugins and skills whose source or install manifests were inspected**, organized into 22 capability categories (aligned with the companion site [deepseekharnessplugins.com](https://deepseekharnessplugins.com)); the full listing is split into 22 category pages under [`docs/categories/`](docs/categories/). Plus a **full aggregated catalog — [`CATALOG.md`](CATALOG.md), 3,801 repositories** — merged and deduplicated from GitHub search and several community directories. **Aggregation is not an installation, compatibility, maintenance, or security certification**; only the verified subset enters the main directory, with evidence in [data/verified-plugins.csv](data/verified-plugins.csv) and [data/audit-results.csv](data/audit-results.csv).[3]
 
 | Navigation | Purpose |
 | --- | --- |
@@ -99,7 +99,7 @@ An entry in this section has at least one verified native signal: a reproducible
 | [GooDAnDReaDY/dsh-clinebot](https://github.com/GooDAnDReaDY/dsh-clinebot) | Use a ClinePass subscription as a native DSH model provider with quota meters, model sync, account failover and usage analytics. | `dsh plugin --profile web add @goodandready/dsh-clinebot   (verified against npm 0.6.43, whose tarball ships package/lib/** and package/cordis.patch.yml; requires DSH >=0.2.1-rc.2 <0.2.3-0 and Node 22+)` | MIT; Key discovery reads editor/CLI credential files on the machine and the built-in updater executes the dsh CLI from inside the host process — keep it on a trusted loopback GUI. The engines/compatibility range pins DSH to the 0.2.1/0.2.2 lines, so newer profiles will refuse it. |
 | [xuanfu-web/dsh-metaphysics](https://github.com/xuanfu-web/dsh-metaphysics) | Compute and discuss 22 divination and calendar systems in-chat via the metaphysics_chart tool, with a sidebar chart panel and an offline single-file page. | `dsh plugin install dsh-metaphysics   (verified against npm 0.85.1, whose tarball contains package/index.js, package/package.json and package/cordis.patch.yml; README also documents dsh plugin install /path/to/dsh-metaphysics and a .tgz path)` | MIT; README install block still references an older dsh-metaphysics-0.17.0.tgz; the tool 'handle' encodes birth date/time/place without encryption and chart params are kept in browser localStorage, so treat as personal data; results are explicitly entertainment/cultural reference, not medical, investment or legal advice. |
 
-> This category has **111** verified entries, [view the full list →](docs/categories/utilities.en.md)
+> This category has **112** verified entries, [view the full list →](docs/categories/utilities.en.md)
 
 ### Desktop & Apps
 

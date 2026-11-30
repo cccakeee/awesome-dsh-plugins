@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Catalog](https://img.shields.io/badge/catalog-3801-2563eb)
-![Verified](https://img.shields.io/badge/verified-3009-16a34a)
+![Verified](https://img.shields.io/badge/verified-3010-16a34a)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
 [English](README.en.md) | **简体中文** | [🌐 网站](https://deepseekharnessplugins.com)
@@ -11,7 +11,7 @@
 
 DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“Everything is a plugin”架构：Profile 组合 Bundle，外部插件通常以 `package.json` 的 `dsh` 字段及 patch 文件声明挂载方式。[1] [2] 因此，本目录中的安装方法和兼容性应在你自己的 DSH 版本上先行验证。
 
-**快照日期：2026-11-30。** 本版主目录收录 **3009 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（3801 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
+**快照日期：2026-11-30。** 本版主目录收录 **3010 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（3801 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
 
 | 导航 | 内容 |
 | --- | --- |
@@ -100,7 +100,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 | [GooDAnDReaDY/dsh-clinebot](https://github.com/GooDAnDReaDY/dsh-clinebot) | Use a ClinePass subscription as a native DSH model provider with quota meters, model sync, account failover and usage analytics. | `dsh plugin --profile web add @goodandready/dsh-clinebot   (verified against npm 0.6.43, whose tarball ships package/lib/** and package/cordis.patch.yml; requires DSH >=0.2.1-rc.2 <0.2.3-0 and Node 22+)` | MIT；Key discovery reads editor/CLI credential files on the machine and the built-in updater executes the dsh CLI from inside the host process — keep it on a trusted loopback GUI. The engines/compatibility range pins DSH to the 0.2.1/0.2.2 lines, so newer profiles will refuse it. |
 | [xuanfu-web/dsh-metaphysics](https://github.com/xuanfu-web/dsh-metaphysics) | Compute and discuss 22 divination and calendar systems in-chat via the metaphysics_chart tool, with a sidebar chart panel and an offline single-file page. | `dsh plugin install dsh-metaphysics   (verified against npm 0.85.1, whose tarball contains package/index.js, package/package.json and package/cordis.patch.yml; README also documents dsh plugin install /path/to/dsh-metaphysics and a .tgz path)` | MIT；README install block still references an older dsh-metaphysics-0.17.0.tgz; the tool 'handle' encodes birth date/time/place without encryption and chart params are kept in browser localStorage, so treat as personal data; results are explicitly entertainment/cultural reference, not medical, investment or legal advice. |
 
-> 该分类共 **111** 个已核验条目，[查看完整清单 →](docs/categories/utilities.md)
+> 该分类共 **112** 个已核验条目，[查看完整清单 →](docs/categories/utilities.md)
 
 ### 桌面与应用
 
