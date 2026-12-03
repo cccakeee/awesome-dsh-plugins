@@ -218,7 +218,9 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 ### 语音
 
-> 暂无已核验条目。
+| 插件 | 能力 | 安装或挂载方式 | 许可 / 风险 |
+| --- | --- | --- | --- |
+| [FormaMindPro/dsh-vibeforma](https://github.com/FormaMindPro/dsh-vibeforma) | 在聊天输入框接入本地语音识别：麦克风按钮实时听写，并提供两个 agent 工具，可批量转写文件夹内的音视频、把 .srt/.vtt/.txt 写到源文件旁边。 | `dsh plugin --profile <profile> add @formamindpro/dsh-vibeforma@1.1.0`（npm），或在 DSH 的 Plugins 页面按包名添加，然后重启 DSH | MIT；仅支持 Windows，需要本机运行 VibeForma 桌面应用；识别全部在本机完成，不访问云端、不需要 API Key。 |
 
 ### 清单与资源
 

@@ -217,7 +217,9 @@ An entry in this section has at least one verified native signal: a reproducible
 
 ### Voice & Speech
 
-> No verified entries yet.
+| Plugin | Capability | Install or mount | License / Risk |
+| --- | --- | --- | --- |
+| [FormaMindPro/dsh-vibeforma](https://github.com/FormaMindPro/dsh-vibeforma) | Dictation through the chat microphone button plus two agent tools: transcribe every audio/video file in a folder and write `.srt`/`.vtt`/`.txt` beside each source. | `dsh plugin --profile <profile> add @formamindpro/dsh-vibeforma@1.1.0` (npm), or add the package by name from DSH's Plugins page, then restart DSH | MIT; Windows only and needs the local VibeForma desktop app running; all transcription happens on the machine, with no cloud calls or API keys. |
 
 ### Lists & Resources
 
