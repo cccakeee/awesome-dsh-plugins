@@ -1,8 +1,8 @@
 # awesome-dsh-plugins
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Catalog](https://img.shields.io/badge/catalog-3907-2563eb)
-![Verified](https://img.shields.io/badge/verified-3115-16a34a)
+![Catalog](https://img.shields.io/badge/catalog-3908-2563eb)
+![Verified](https://img.shields.io/badge/verified-3116-16a34a)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
 **English** | [简体中文](README.md) | [🌐 Website](https://deepseekharnessplugins.com)
@@ -11,11 +11,11 @@
 
 DeepSeek Harness is in **Developer Preview** and uses Cordis' “Everything is a plugin” architecture. A DSH profile composes bundles; external extensions commonly declare their loading mechanism through a `dsh` field in `package.json` and a patch file.[1] [2] Test every installation against your own DSH release before relying on it.
 
-**Snapshot: 2026-12-12.** This edition's main directory includes **3115 verified plugins and skills whose source or install manifests were inspected**, organized into 22 capability categories (aligned with the companion site [deepseekharnessplugins.com](https://deepseekharnessplugins.com)); the full listing is split into 22 category pages under [`docs/categories/`](docs/categories/). Plus a **full aggregated catalog — [`CATALOG.md`](CATALOG.md), 3,907 repositories** — merged and deduplicated from GitHub search and several community directories. **Aggregation is not an installation, compatibility, maintenance, or security certification**; only the verified subset enters the main directory, with evidence in [data/verified-plugins.csv](data/verified-plugins.csv) and [data/audit-results.csv](data/audit-results.csv).[3]
+**Snapshot: 2026-12-12.** This edition's main directory includes **3116 verified plugins and skills whose source or install manifests were inspected**, organized into 22 capability categories (aligned with the companion site [deepseekharnessplugins.com](https://deepseekharnessplugins.com)); the full listing is split into 22 category pages under [`docs/categories/`](docs/categories/). Plus a **full aggregated catalog — [`CATALOG.md`](CATALOG.md), 3,908 repositories** — merged and deduplicated from GitHub search and several community directories. **Aggregation is not an installation, compatibility, maintenance, or security certification**; only the verified subset enters the main directory, with evidence in [data/verified-plugins.csv](data/verified-plugins.csv) and [data/audit-results.csv](data/audit-results.csv).[3]
 
 | Navigation | Purpose |
 | --- | --- |
-| [Full aggregated catalog](#full-aggregated-catalog) | **All 3,907** DSH-related repositories, including unreviewed candidates; [audit log](data/audit-results.csv) |
+| [Full aggregated catalog](#full-aggregated-catalog) | **All 3,908** DSH-related repositories, including unreviewed candidates; [audit log](data/audit-results.csv) |
 | [Verified directory](#verified-directory) | Verified loadable extensions grouped into 22 capability categories (aligned with the [site](https://deepseekharnessplugins.com)) |
 | [UI & Experience](#ui--experience) · [Sessions & Messages](#sessions--messages) · [Other](#other) · [Desktop & Apps](#desktop--apps) · [MCP & Protocols](#mcp--protocols) · [Plugin Tooling](#plugin-tooling) · [Web UI & Frontend](#web-ui--frontend) · [Themes & Skins](#themes--skins) · [Security & Auth](#security--auth) · [Chat & IM](#chat--im) · [CLI & Terminal](#cli--terminal) · [Voice & Speech](#voice--speech) · [Lists & Resources](#lists--resources) · [Usage & Billing](#usage--billing) · [Agents, Automation & Workflows](#agents-automation--workflows) · [Integrations & Sharing](#integrations--sharing) · [Developer Tools](#developer-tools) · [Knowledge & Research](#knowledge--research) · [Design, Media & Vision](#design-media--vision) · [Web & Browser](#web--browser) · [Ecosystem & Resources](#ecosystem--resources) · [Just for Fun](#just-for-fun) | 22 category anchors |
 | [Built-in DSH components](#official-built-in-capabilities-not-community-plugins) | Runtime components shipped in the official source tree |
@@ -41,7 +41,7 @@ An entry in this section has at least one verified native signal: a reproducible
 
 | Navigation | Purpose |
 | --- | --- |
-| [Full aggregated catalog](#full-aggregated-catalog) | **All 3,907** DSH-related repositories, including unreviewed candidates; [audit log](data/audit-results.csv) |
+| [Full aggregated catalog](#full-aggregated-catalog) | **All 3,908** DSH-related repositories, including unreviewed candidates; [audit log](data/audit-results.csv) |
 | Category pages (full listings) | [UI & Experience](docs/categories/ui-experience.en.md) · [Sessions & Messages](docs/categories/sessions-messages.en.md) · [Other](docs/categories/utilities.en.md) · [Desktop & Apps](docs/categories/desktop.en.md) · [MCP & Protocols](docs/categories/mcp.en.md) · [Plugin Tooling](docs/categories/plugin-tools.en.md) · [Web UI & Frontend](docs/categories/web-ui.en.md) · [Themes & Skins](docs/categories/theme.en.md) · [Security & Auth](docs/categories/security.en.md) · [Chat & IM](docs/categories/chat-im.en.md) · [CLI & Terminal](docs/categories/cli.en.md) · [Voice & Speech](docs/categories/voice.en.md) · [Lists & Resources](docs/categories/lists.en.md) · [Usage & Billing](docs/categories/billing.en.md) · [Agents, Automation & Workflows](docs/categories/agents-workflows.en.md) · [Integrations & Sharing](docs/categories/integrations-sharing.en.md) · [Developer Tools](docs/categories/developer-tools.en.md) · [Knowledge & Research](docs/categories/knowledge-research.en.md) · [Design, Media & Vision](docs/categories/media-vision.en.md) · [Web & Browser](docs/categories/web-browser.en.md) · [Ecosystem & Resources](docs/categories/ecosystem-resources.en.md) · [Just for Fun](docs/categories/fun.en.md) |
 | [Built-in DSH components](#official-built-in-capabilities-not-community-plugins) | Runtime components shipped in the official source tree |
 | [Watchlist and related projects](#watchlist-and-related-projects) | Related but unverified or non-loadable projects |
@@ -237,6 +237,7 @@ An entry in this section has at least one verified native signal: a reproducible
 
 | Plugin | Capability | Install or mount | License / Risk |
 | --- | --- | --- | --- |
+| [Seramys/dsh-costacean](https://github.com/Seramys/dsh-costacean) | Local cost meter for DSH sessions: per-model pricing with spend broken down by workspace, preset, model, tool, source and session, separate cache and peak/off-peak ledgers, and soft budgets that turn amber near the limit and red when exceeded. | `dsh plugin --profile desktop add dsh-costacean (npm latest 0.1.0; replace desktop with your profile, or use Plugins -> Add plugin with the package name dsh-costacean); restart DSH` | MIT; Local-only: reads DSH session events and its bundled price catalog, stores settings and ledger data under $DSH_HOME/dsh-costacean.json; no outbound network, API keys or telemetry found in runtime source. Amounts are estimates from the bundled price table, not provider bills. Soft budgets only warn by color and do not block requests. Requires DSH >=0.2.2-rc.3 <0.3.0. |
 | [gongfpp/dsh-cost-voice](https://github.com/gongfpp/dsh-cost-voice) | Announces each turn's estimated cost with bundled voice clips at the end of the turn, with a switchable voice pack. | `dsh plugin --profile web add dsh-cost-voice@1.2.0; restart dsh web` | MIT; Code is MIT, but the bundled audio clips and icon are excluded from MIT and limited to personal, non-commercial use with this plugin (see THIRD-PARTY-NOTICES.md). Amounts are estimates from a local price table, not provider bills. DSH >=0.2.1-0 <0.3.0-0. |
 | [Aily-DSH/dsh-peak-guard](https://github.com/Aily-DSH/dsh-peak-guard) | Pauses and resumes chosen DSH sessions around DeepSeek peak-price hours: warns before peak, stops ticked sessions at the boundary and resumes them off-peak, with a Chinese holiday / make-up-workday calendar. | `dsh plugin --profile desktop add "git+https://github.com/Aily-DSH/dsh-peak-guard.git"; restart DSH` | MIT; Interrupts long turns at the boundary (grace period configurable); only acts on sessions you tick. |
 | [bpc-oss/dsh-web-billing](https://github.com/bpc-oss/dsh-web-billing) | RMB/USD token-billing for dsh web: official-policy auto pricing with peak/off-peak hours, per-message ledger, account balance polling, locale-driven currency display; host /billing route + hand-written client fee badge/panel (read-only over session/event). | `dsh plugin --profile web add github:bpc-oss/dsh-web-billing  (or dsh plugin --profile web add dsh-web-billing after publish); restart dsh web` | MIT |
@@ -246,9 +247,8 @@ An entry in this section has at least one verified native signal: a reproducible
 | [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | 会话费用统计（中英双语）：本会话/当日费用、历史记录与官方价格同步；会话徽章、侧边栏余额与预算图框、设置页 | `dsh plugin --profile web add github:Han-1413141/dsh-cost-meter` | MIT |
 | [hccccc01333/dsh-analytics](https://github.com/hccccc01333/dsh-analytics) | Agent FinOps/Token 用量分析：从会话 Engine+Cache 收集用量，webServer 挂载时提供只读 /analytics JSON 路由与浏览器 client bundle，含 skill/sub-agent ROI 分析 | `dsh plugin --profile web add dsh-analytics (或 add github:you/dsh-analytics#<sha> / 本地目录)` | MIT |
 | [hnmrxz/dsh-plugin-deepseek-balance](https://github.com/hnmrxz/dsh-plugin-deepseek-balance) | 底部状态栏实时显示 DeepSeek 账户余额（同源路由 /dsh-deepseek-balance，credentials seam 实时解析 API Key，10 秒缓存） | `npm install dsh-plugin-deepseek-balance 后，在 ~/.dsh/profiles/web/cordis.patch.yml 插入 name: dsh-plugin-deepseek-balance` | MIT; Not yet published to npm - use local install until published. |
-| [hnmrxz/dsh-plugin-usage-dashboard](https://github.com/hnmrxz/dsh-plugin-usage-dashboard) | 底部状态栏 DeepSeek 用量与估算花费：按会话聚合 token/成本，余额预算告警（复用与余额插件同一条凭据链路） | `npm install dsh-plugin-usage-dashboard 后，在 ~/.dsh/profiles/web/cordis.patch.yml 插入 name: dsh-plugin-usage-dashboard` | MIT |
 
-> This category has **40** verified entries, [view the full list →](docs/categories/billing.en.md)
+> This category has **41** verified entries, [view the full list →](docs/categories/billing.en.md)
 
 ### Agents, Automation & Workflows
 
