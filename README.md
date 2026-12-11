@@ -238,6 +238,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 插件 | 能力 | 安装或挂载方式 | 许可 / 风险 |
 | --- | --- | --- | --- |
+| [Seramys/dsh-costacean](https://github.com/Seramys/dsh-costacean) | Per-model cost meter for DSH sessions: spend broken down by workspace, preset, model, tool, source and session, cache and peak/off-peak ledgers, soft budgets that turn amber at 80% and red at 100%. | `dsh plugin --profile <profile> add dsh-costacean (npm latest 0.1.0); restart the profile` | MIT；Local-only: reads DSH session events and its bundled price catalog; no network access, no API keys, no telemetry. |
 | [gongfpp/dsh-cost-voice](https://github.com/gongfpp/dsh-cost-voice) | Announces each turn's estimated cost with bundled voice clips at the end of the turn, with a switchable voice pack. | `dsh plugin --profile web add dsh-cost-voice@1.2.0; restart dsh web` | MIT；Code is MIT, but the bundled audio clips and icon are excluded from MIT and limited to personal, non-commercial use with this plugin (see THIRD-PARTY-NOTICES.md). Amounts are estimates from a local price table, not provider bills. DSH >=0.2.1-0 <0.3.0-0. |
 | [Aily-DSH/dsh-peak-guard](https://github.com/Aily-DSH/dsh-peak-guard) | Pauses and resumes chosen DSH sessions around DeepSeek peak-price hours: warns before peak, stops ticked sessions at the boundary and resumes them off-peak, with a Chinese holiday / make-up-workday calendar. | `dsh plugin --profile desktop add "git+https://github.com/Aily-DSH/dsh-peak-guard.git"; restart DSH` | MIT；Interrupts long turns at the boundary (grace period configurable); only acts on sessions you tick. |
 | [bpc-oss/dsh-web-billing](https://github.com/bpc-oss/dsh-web-billing) | RMB/USD token-billing for dsh web: official-policy auto pricing with peak/off-peak hours, per-message ledger, account balance polling, locale-driven currency display; host /billing route + hand-written client fee badge/panel (read-only over session/event). | `dsh plugin --profile web add github:bpc-oss/dsh-web-billing  (or dsh plugin --profile web add dsh-web-billing after publish); restart dsh web` | MIT |
@@ -249,7 +250,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 | [hnmrxz/dsh-plugin-deepseek-balance](https://github.com/hnmrxz/dsh-plugin-deepseek-balance) | 底部状态栏实时显示 DeepSeek 账户余额（同源路由 /dsh-deepseek-balance，credentials seam 实时解析 API Key，10 秒缓存） | `npm install dsh-plugin-deepseek-balance 后，在 ~/.dsh/profiles/web/cordis.patch.yml 插入 name: dsh-plugin-deepseek-balance` | MIT；Not yet published to npm - use local install until published. |
 | [hnmrxz/dsh-plugin-usage-dashboard](https://github.com/hnmrxz/dsh-plugin-usage-dashboard) | 底部状态栏 DeepSeek 用量与估算花费：按会话聚合 token/成本，余额预算告警（复用与余额插件同一条凭据链路） | `npm install dsh-plugin-usage-dashboard 后，在 ~/.dsh/profiles/web/cordis.patch.yml 插入 name: dsh-plugin-usage-dashboard` | MIT |
 
-> 该分类共 **40** 个已核验条目，[查看完整清单 →](docs/categories/billing.md)
+> 该分类共 **41** 个已核验条目，[查看完整清单 →](docs/categories/billing.md)
 
 ### Agent、自动化与工作流
 
