@@ -610,7 +610,7 @@
 - [lhh010/dsh-input-history](https://github.com/lhh010/dsh-input-history) — DSH Web 输入历史插件：Ctrl+Up / Ctrl+Down 像终端一样召回与切换已发送消息，零核心改动 · ⭐4 · BSD-3-Clause · TypeScript ✅
 - [Meredith2328/dsh-sticky-note](https://github.com/Meredith2328/dsh-sticky-note) — 左下角便签：随手记点子/感想/TODO，实时保存到归档目录，清单+悬浮归档 · ⭐4 · MIT · JavaScript ✅
 - [renat3u/dsh-web-archive](https://github.com/renat3u/dsh-web-archive) — 折叠对话当中众多的“无用消息”，例如Think、Bash等 · ⭐4 · TypeScript ✅
-- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — Whale Trail · 鲸迹 — automatic local achievement badges for DeepSeek Harness, with whale-themed evolving artwork. · ⭐4 · UNLICENSED · TypeScript ✅
+- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — Whale Trail v3.0.0 turns everyday Harness use into 91 local badges and 160 marine collectibles, with fish earning coins for 68 shop items including 2027 seas… · ⭐4 · MIT · TypeScript ✅
 - [Small-tailqwq/dsh-deepcel](https://github.com/Small-tailqwq/dsh-deepcel) — 一款模仿 excel 的 dsh 皮肤 · ⭐4 · TypeScript ✅
 - [chen-001/dsh-chat-width](https://github.com/chen-001/dsh-chat-width) — Adjust the width of dsh's reply. · ⭐3 · BSD-3-Clause · TypeScript ✅
 - [dingyi222666/dsh-session-notification](https://github.com/dingyi222666/dsh-session-notification) — 提供会话完成等四种状态的通知响应，支持浏览器提示和提示词 · ⭐3 · TypeScript ✅
