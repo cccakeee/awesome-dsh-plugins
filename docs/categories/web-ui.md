@@ -218,5 +218,6 @@
 | [vlln/dsh-navbar](https://github.com/vlln/dsh-navbar) | Conversation node navigation bar: right-edge node strip for fast jump to user messages with hover preview and click scroll. | `dsh plugin --profile web add "github:vlln/dsh-navbar#main"` | MIT；Pure browser-side UI driven by official anchor attribute contract; no polling, routes, tools, or data channel. |
 | [vlln/dsh-task-status](https://github.com/vlln/dsh-task-status) | Background task status bar: dock-slot UI above the composer showing running-task count, expandable details, and live output tail. | `dsh plugin --profile web add "github:vlln/dsh-task-status#main"` | MIT；Local read-only routes (/tasks, /output) tail task output (may contain task-sensitive content); stays within the local web host. |
 | [yuxino/dsh-blue-whale-maid](https://github.com/yuxino/dsh-blue-whale-maid) | dsh web 桌面宠物插件（蓝鲸女仆）：任务完成提醒、进度播报、等待/失败动画、会话跳转按钮。 | `dsh plugin --profile web add github:yuxino/dsh-blue-whale-maid` | MIT；纯 Web GUI 桌面宠物/通知，仅本地渲染，无网络/凭据/文件访问。代码 MIT；精灵图等素材 © simashui，不可商用。 |
+| [ZZM-6/dsh-ephemeral-chat](https://github.com/ZZM-6/dsh-ephemeral-chat) | 在 DSH 对话中选中文字后打开右侧临时对话，支持流式回复与可选的选区消息上下文；不写入主会话。 | `dsh plugin --profile web add github:ZZM-6/dsh-ephemeral-chat` | MIT；发送选中文字及可选的消息上下文到 DSH 配置的模型提供方；不写主会话，不读取文件或工具调用。 |
 
 ← [返回 README](../../README.md)
