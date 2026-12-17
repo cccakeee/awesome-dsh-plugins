@@ -1,8 +1,8 @@
 # awesome-dsh-plugins
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Catalog](https://img.shields.io/badge/catalog-3924-2563eb)
-![Verified](https://img.shields.io/badge/verified-3132-16a34a)
+![Catalog](https://img.shields.io/badge/catalog-3925-2563eb)
+![Verified](https://img.shields.io/badge/verified-3133-16a34a)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
 [English](README.en.md) | **简体中文** | [🌐 网站](https://deepseekharnessplugins.com)
@@ -11,11 +11,11 @@
 
 DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“Everything is a plugin”架构：Profile 组合 Bundle，外部插件通常以 `package.json` 的 `dsh` 字段及 patch 文件声明挂载方式。[1] [2] 因此，本目录中的安装方法和兼容性应在你自己的 DSH 版本上先行验证。
 
-**快照日期：2026-12-12。** 本版主目录收录 **3132 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（3924 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
+**快照日期：2026-12-18。** 本版主目录收录 **3133 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（3925 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
 
 | 导航 | 内容 |
 | --- | --- |
-| [全量聚合目录](#全量聚合目录) | **3924 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
+| [全量聚合目录](#全量聚合目录) | **3925 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
 | [已核验插件目录](#已核验插件目录) | 按 22 个能力分类的已核验可装载扩展（与[网站](https://deepseekharnessplugins.com)同构） |
 | [界面与体验](#界面与体验) · [会话与消息](#会话与消息) · [其他](#其他) · [桌面与应用](#桌面与应用) · [MCP 与协议](#mcp-与协议) · [插件工具](#插件工具) · [Web 界面与前端](#web-界面与前端) · [主题与皮肤](#主题与皮肤) · [安全与鉴权](#安全与鉴权) · [聊天与 IM](#聊天与-im) · [命令行与终端](#命令行与终端) · [语音](#语音) · [清单与资源](#清单与资源) · [用量与计费](#用量与计费) · [Agent、自动化与工作流](#agent自动化与工作流) · [集成与分享](#集成与分享) · [开发者工具](#开发者工具) · [知识与研究](#知识与研究) · [设计、媒体与视觉](#设计媒体与视觉) · [网页与浏览器](#网页与浏览器) · [生态与资源](#生态与资源) · [纯属好玩](#纯属好玩) | 22 个分类锚点 |
 | [官方内置能力](#官方内置能力不是社区插件) | 随 DSH 源码发行的官方运行时构件 |
@@ -42,7 +42,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 导航 | 内容 |
 | --- | --- |
-| [全量聚合目录](#全量聚合目录) | **3924 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
+| [全量聚合目录](#全量聚合目录) | **3925 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
 | 分类目录（完整清单） | [界面与体验](docs/categories/ui-experience.md) · [会话与消息](docs/categories/sessions-messages.md) · [其他](docs/categories/utilities.md) · [桌面与应用](docs/categories/desktop.md) · [MCP 与协议](docs/categories/mcp.md) · [插件工具](docs/categories/plugin-tools.md) · [Web 界面与前端](docs/categories/web-ui.md) · [主题与皮肤](docs/categories/theme.md) · [安全与鉴权](docs/categories/security.md) · [聊天与 IM](docs/categories/chat-im.md) · [命令行与终端](docs/categories/cli.md) · [语音](docs/categories/voice.md) · [清单与资源](docs/categories/lists.md) · [用量与计费](docs/categories/billing.md) · [Agent、自动化与工作流](docs/categories/agents-workflows.md) · [集成与分享](docs/categories/integrations-sharing.md) · [开发者工具](docs/categories/developer-tools.md) · [知识与研究](docs/categories/knowledge-research.md) · [设计、媒体与视觉](docs/categories/media-vision.md) · [网页与浏览器](docs/categories/web-browser.md) · [生态与资源](docs/categories/ecosystem-resources.md) · [纯属好玩](docs/categories/fun.md) |
 | [官方内置能力](#官方内置能力不是社区插件) | 随 DSH 源码发行的官方运行时构件 |
 | [相关项目与观察名单](#相关项目与观察名单不计入主目录) | 相关但并非已核验原生插件的项目 |
@@ -72,6 +72,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 插件 | 能力 | 安装或挂载方式 | 许可 / 风险 |
 | --- | --- | --- | --- |
+| [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) | Bilingual side-chat and session handoff for DSH Desktop: trace branch origins, open official side conversations, quote history, send messages across sessions, track replies, and fork into the current directory or a Git worktree. | `"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop add https://github.com/leliu/dsh-sidechat-plus/releases/download/v0.2.0/dsh-sidechat-plus-0.2.0.tgz` | MIT；Verified on macOS DSH Desktop 0.3.0-rc.1; declared range >=0.3.0-rc.1 <0.4.0-0 with Node >=22.19.0. Reads session history and selected UTF-8 text files; messages may be processed by the configured model provider (no extra API key, browser login or third-party relay). Cross-directory delivery requires separate confirmation, worktree forks run local Git, and the optional installer downloads official DSH components from npm. |
 | [gpboyer2/dsh-archived-open](https://github.com/gpboyer2/dsh-archived-open) | Clicking an archived session row in the DSH sidebar unarchives it and opens it in one step. | `dsh plugin --profile <profile> add github:gpboyer2/dsh-archived-open (or clone to ~/.dsh/plugins/dsh-archived-open and dsh plugin --profile <profile> add link:$HOME/.dsh/plugins/dsh-archived-open); restart DSH.` | MIT；DSH 0.2.x desktop/Web client only; opening an archived session unarchives it (it is not re-archived), archived rows in search results are not handled, and the shipped patch enables debug trace logging by default. Desktop profile installs go through the in-app Plugins page or a manual dependencies/symlink edit. |
 | [gpboyer2/dsh-session-title-on-turnend](https://github.com/gpboyer2/dsh-session-title-on-turnend) | After each turn, summarizes the session's user messages with a configurable model route and writes a length-limited title back through ctx.sessionTitle. | `dsh plugin --profile <profile> add github:gpboyer2/dsh-session-title-on-turnend (or clone to ~/.dsh/plugins/dsh-session-title-on-turnend and dsh plugin --profile <profile> add link:$HOME/.dsh/plugins/dsh-session-title-on-turnend); restart DSH.` | MIT；The bundle patch disables DSH's built-in first-prompt title provider. The shipped default route (provider magpie, model local-31-99/qwen3.8-27b) is the author's LAN model, so set provider/model to a route you actually have; if it is unreachable the old title is kept. Desktop profile installs go through the in-app Plugins page or a manual dependencies/symlink edit. |
 | [PerryLink/dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) | Migrates Claude Code sessions, memories, skills and CLAUDE.md into DSH for seamless resume (claude_scan / import_claude / resume-claude / web panel). | `dsh plugin --profile <name> add dsh-claude-move (or github:PerryLink/dsh-claude-move, or ./dsh-claude-move-<version>.tgz after pnpm pack)` | Apache-2.0；Reads ~/.claude (transcripts, memories, skills, settings) read-only and writes DSH session logs via sessionPersistence; no network or credentials; suspected secrets reported by position only. |
@@ -81,9 +82,8 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 | [MichengAI/dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager) | Archive sessions from sidebar, browse/manage in Settings->Archived, restore single/all, permanent delete with double-confirm. | `dsh plugin --profile web add @michengai/dsh-archive-manager@latest` | Apache-2.0；Not an official DeepSeek product; verify plugin source before granting delete permissions. |
 | [AgentConnect/dsh-awiki](https://github.com/AgentConnect/dsh-awiki) | Web-profile DSH bundle adding AWiki identity (OTP login/recovery), IM (DMs, groups, attachments), AI summaries, 5 mail + 5 message agent tools. | `dsh plugin --profile web add @awiki/dsh-plugin@latest` | MIT；Third-party org (not DeepSeek); depends on hosted awiki.ai services; v1 lacks E2E encryption. |
 | [boomzikazita/dsh-cybernetics](https://github.com/boomzikazita/dsh-cybernetics) | Agent 工具循环的控制论运行时：前馈拦截不可逆操作、EMA 失败率滤波、fast/deep/conservative 档位自适应稳定阀、发散/振荡检测、能控性自检 | `dsh plugin --profile web add github:boomzikazita/dsh-cybernetics` | MIT；拦截并记录本地工具调用、写本地 NDJSON 状态日志；不访问网络、无需 API Key；会 block 命中规则的工具调用 |
-| [yjh051108/dsh-router-standard](https://github.com/yjh051108/dsh-router-standard) | Task-aware reasoning-mode router for DSH: classifies first real user message (build/fix/ambiguous), injects matching persona + band-gated tool surface, progressive tool disclosure, dev_router_status/mode/subagent commands | `Copy-Item -Recurse .\preset\router-standard $HOME\.dsh\.agent-presets\router-standard; npm package dsh-router-standard` | MIT；Research artifact; author formally retracted dual-attractor theory sections; presets are experimental and rewrite first-turn prompts |
 
-> 该分类共 **111** 个已核验条目，[查看完整清单 →](docs/categories/sessions-messages.md)
+> 该分类共 **112** 个已核验条目，[查看完整清单 →](docs/categories/sessions-messages.md)
 
 ### 其他
 
