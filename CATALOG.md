@@ -3578,7 +3578,7 @@
 - [liyupi/dsh-kun-like-pet](https://github.com/liyupi/dsh-kun-like-pet) — Kun Like 桌宠 —— DeepSeek Harness 桌面宠物插件：右下角小坤宠随 Agent 工作状态切换 9 种动作，任务完成播放「你干嘛~哎哟」 · ⭐9 · MIT · JavaScript ✅
 - [william-jin-cmu/dsh-stickers](https://github.com/william-jin-cmu/dsh-stickers) — DSH WebUI sticker plugin for bidirectional user and agent reactions · ⭐8 · BSD-3-Clause · JavaScript ✅
 - [keleus/deepseek-pet](https://github.com/keleus/deepseek-pet) — 在你的deepseek-harness上养一只吃白饭的大蓝鲸 · ⭐5 · MIT · JavaScript ✅
-- [gongfpp/dsh-novel-fish](https://github.com/gongfpp/dsh-novel-fish) — 小说摸鱼：在 DSH 真实对话的思考/工具区域里读本地小说（EPUB/TXT/MD），保留原文、进度本地保存、不发给模型。DSH Web plugin, host >=0.2.1-rc.2 <0.3.0-0. · ⭐4 · MIT · JavaScript ✅
+- [gongfpp/dsh-novel-fish](https://github.com/gongfpp/dsh-novel-fish) — 小说摸鱼：在 DSH 真实对话的思考/工具区域里读本地小说（EPUB/TXT/MD），保留原文、进度本地保存、不发给模型。DSH Web plugin, host >=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-0 <0.4.0-0. · ⭐4 · MIT · JavaScript ✅
 - [HuanLinOTO/dsh-plugin-d399](https://github.com/HuanLinOTO/dsh-plugin-d399) — 模型生成时右下角弹出小游戏菜单（Wordle/消消乐/192 款参数化小游戏，可拓展注册表） | Pops up a mini-game menu while the model generates (Wordle/Match-3/192 parametric mini-games, extensible reg… · ⭐4 · NOASSERTION · JavaScript ✅
 - [Moeblack/deepseek-manners](https://github.com/Moeblack/deepseek-manners) — DSH 插件：给每次消息后注入感谢语（deepseek-manners） · ⭐4 · TypeScript ✅
 - [AnacondaKC/dsh-douyin](https://github.com/AnacondaKC/dsh-douyin) — DSH WebUI 侧栏短视频插件：原生播放器、系列导航、直链解析与精确历史回放 · ⭐2 · BSD-3-Clause · TypeScript ✅
