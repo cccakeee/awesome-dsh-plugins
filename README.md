@@ -1,8 +1,8 @@
 # awesome-dsh-plugins
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Catalog](https://img.shields.io/badge/catalog-3925-2563eb)
-![Verified](https://img.shields.io/badge/verified-3133-16a34a)
+![Catalog](https://img.shields.io/badge/catalog-3926-2563eb)
+![Verified](https://img.shields.io/badge/verified-3134-16a34a)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
 [English](README.en.md) | **简体中文** | [🌐 网站](https://deepseekharnessplugins.com)
@@ -11,11 +11,11 @@
 
 DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“Everything is a plugin”架构：Profile 组合 Bundle，外部插件通常以 `package.json` 的 `dsh` 字段及 patch 文件声明挂载方式。[1] [2] 因此，本目录中的安装方法和兼容性应在你自己的 DSH 版本上先行验证。
 
-**快照日期：2026-12-18。** 本版主目录收录 **3133 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（3925 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
+**快照日期：2026-12-18。** 本版主目录收录 **3134 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（3926 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
 
 | 导航 | 内容 |
 | --- | --- |
-| [全量聚合目录](#全量聚合目录) | **3925 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
+| [全量聚合目录](#全量聚合目录) | **3926 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
 | [已核验插件目录](#已核验插件目录) | 按 22 个能力分类的已核验可装载扩展（与[网站](https://deepseekharnessplugins.com)同构） |
 | [界面与体验](#界面与体验) · [会话与消息](#会话与消息) · [其他](#其他) · [桌面与应用](#桌面与应用) · [MCP 与协议](#mcp-与协议) · [插件工具](#插件工具) · [Web 界面与前端](#web-界面与前端) · [主题与皮肤](#主题与皮肤) · [安全与鉴权](#安全与鉴权) · [聊天与 IM](#聊天与-im) · [命令行与终端](#命令行与终端) · [语音](#语音) · [清单与资源](#清单与资源) · [用量与计费](#用量与计费) · [Agent、自动化与工作流](#agent自动化与工作流) · [集成与分享](#集成与分享) · [开发者工具](#开发者工具) · [知识与研究](#知识与研究) · [设计、媒体与视觉](#设计媒体与视觉) · [网页与浏览器](#网页与浏览器) · [生态与资源](#生态与资源) · [纯属好玩](#纯属好玩) | 22 个分类锚点 |
 | [官方内置能力](#官方内置能力不是社区插件) | 随 DSH 源码发行的官方运行时构件 |
@@ -42,7 +42,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 导航 | 内容 |
 | --- | --- |
-| [全量聚合目录](#全量聚合目录) | **3925 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
+| [全量聚合目录](#全量聚合目录) | **3926 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
 | 分类目录（完整清单） | [界面与体验](docs/categories/ui-experience.md) · [会话与消息](docs/categories/sessions-messages.md) · [其他](docs/categories/utilities.md) · [桌面与应用](docs/categories/desktop.md) · [MCP 与协议](docs/categories/mcp.md) · [插件工具](docs/categories/plugin-tools.md) · [Web 界面与前端](docs/categories/web-ui.md) · [主题与皮肤](docs/categories/theme.md) · [安全与鉴权](docs/categories/security.md) · [聊天与 IM](docs/categories/chat-im.md) · [命令行与终端](docs/categories/cli.md) · [语音](docs/categories/voice.md) · [清单与资源](docs/categories/lists.md) · [用量与计费](docs/categories/billing.md) · [Agent、自动化与工作流](docs/categories/agents-workflows.md) · [集成与分享](docs/categories/integrations-sharing.md) · [开发者工具](docs/categories/developer-tools.md) · [知识与研究](docs/categories/knowledge-research.md) · [设计、媒体与视觉](docs/categories/media-vision.md) · [网页与浏览器](docs/categories/web-browser.md) · [生态与资源](docs/categories/ecosystem-resources.md) · [纯属好玩](docs/categories/fun.md) |
 | [官方内置能力](#官方内置能力不是社区插件) | 随 DSH 源码发行的官方运行时构件 |
 | [相关项目与观察名单](#相关项目与观察名单不计入主目录) | 相关但并非已核验原生插件的项目 |
@@ -315,6 +315,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 插件 | 能力 | 安装或挂载方式 | 许可 / 风险 |
 | --- | --- | --- | --- |
+| [followbin/dsh-selection](https://github.com/followbin/dsh-selection) | Select text in any app or capture a screen region on macOS/Windows and let the configured DSH model translate, explain, summarize, extract text (OCR) or answer, with streaming answers, annotations, pinning and local history/settings under ~/.dsh/selection. | `dsh plugin --profile desktop add @followbin/dsh-selection (npm latest 0.3.3; or in DSH Desktop 0.3.0-rc.2+ open Plugins -> Add plugin and enter @followbin/dsh-selection)` | MIT；macOS 14+ requires Accessibility (read selected text) and Screen & System Audio Recording (capture) permissions granted to DeepSeek Harness; Windows 10/11 needs none, though Windows cannot read selections from apps running as administrator. Selected text and screenshots go to the model configured in DSH; no extra API key, settings/usage stay in ~/.dsh/selection. Depends on @webviewjs/webview 0.6.0 and Node >=24; declared DSH ^0.3.0-rc.2 (README requires Desktop 0.3.0-rc.2 or later); multi-display capture with mixed scaling is untested. |
 | [sleepy-zone/sleepy-character-lab](https://github.com/sleepy-zone/sleepy-character-lab) | Builds character cards and reusable hair/outfit/shoe/pose asset libraries and renders character images from a DSH sidebar panel. | `dsh plugin --profile web add github:sleepy-zone/sleepy-character-lab#253273948f138ccf258ca6fb39f3b5b35155f85a   (or DSH Plugins -> Add plugin -> select the cloned folder; plugin_manager install_bundle target git+https://github.com/sleepy-zone/sleepy-character-lab.git#<full commit>) then restart DSH` | NOASSERTION；Source-available, not OSI open source: GitHub reports NOASSERTION while the README states PolyForm Noncommercial 1.0.0 plus a separate commercial license. No tags exist, so pin the full commit; requires a logged-in local Codex CLI and was only exercised on DSH 0.2.2-rc.5 / macOS. |
 | [Harm0ny-AI/Video2Agent](https://github.com/Harm0ny-AI/Video2Agent) | Index YouTube, Bilibili, Douyin and local videos, then search what was said or shown and cite exact frames and timecodes. | `dsh plugin --profile web add dsh-video2agent (optional CLI layer: pip install video2agent && video2agent ui)` | Apache-2.0；Optional platform logins store session credentials in ~/.video2agent with no stated file mode (API keys do go to the OS credential store); published Video-MME figures are a 90-question subset, not the full leaderboard; the DSH plugin is only the integration layer, so FFmpeg and the Python CLI must be installed for real processing; ~20GB default media cache. |
 | [orca-zhang/filens](https://github.com/orca-zhang/filens) | Reads, OCRs, searches and converts ~450 local file formats and previews Office/PDF/iWork/CAD/3D/RAW files inside the DSH sidebar. | `dsh plugin --profile desktop add dsh-filens@0.1.10 (or dsh plugin --profile web add dsh-filens@0.1.10), then restart DSH` | MIT；Install the published dsh-filens package, not github:orca-zhang/filens (root is a monorepo without a dsh field); engines.dsh is an exact-version allowlist (0.2.1-rc.5 through 0.2.3-alpha.2) so DSH upgrades can break loading; Linux/Windows builds are cross-built and only macOS arm64 was natively validated; repo is ~705 MB. |
@@ -324,9 +325,8 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 | [qikairo7/dsh-gemini-pool](https://github.com/qikairo7/dsh-gemini-pool) | Adds Gemini models (including vision and image generation) to DSH from existing Google AI Pro subscriptions, pooled across several accounts with quota-aware failover. | dsh plugin --profile web add github:qikairo7/dsh-gemini-pool  (offline: npm run pack:dist then `dsh plugin --profile web add ./dist/dsh-gemini-pool-*.tgz`); then DSH Settings → Antigravity → 添加 Google 账号, and tick the models in the model picker. | MIT；Author documents that Google has officially called third-party Antigravity access a ToS violation with mass bans (second violation = permanent) — README advises a throwaway Google account; it is not distributed via npm (GitHub/release tarball only) and targets DSH 0.2.2-rc.5 with an engines range that excludes future minors. |
 | [liangdabiao/dsh-realman-studio](https://github.com/liangdabiao/dsh-realman-studio) | Turns one story line into a script, asset images, 15-second photoreal storyboards per episode, renders them through the Jimeng CLI and stitches the episodes, all inside a sidebar workshop. | `dsh plugin --profile web add https://github.com/liangdabiao/dsh-realman-studio   # package.json is private:true, so there is no npm release; then install and log in to the Jimeng 'dreamina-canvas' CLI: https://jimeng.jianying.com/ai-tool/install?from_page=explore` | MIT；private:true means no npm package - install by git/tarball URL only, with no version pinning; image/video generation needs a separate logged-in Jimeng CLI and spends that account's credits; project/history data is persisted under $DSH_HOME. |
 | [nanxfu/dsh-our-imagen](https://github.com/nanxfu/dsh-our-imagen) | Generates and batches images from chat or a workbench UI using remote free Kaggle GPU compute, saving results locally. | `dsh plugin --profile web add dsh-our-imagen   (or dsh plugin --profile web add github:nanxfu/dsh-our-imagen); then supply Kaggle credentials (workbench GPU status -> 运行设置 -> Kaggle 直连 OAuth, or ~/.kaggle/access_token) and restart DSH.` | MIT；Kaggle credentials and GPU quota are used on the user's behalf; the tunnel is a public trycloudflare endpoint protected only by a per-session bearer token, so the daemon must be stopped when idle. |
-| [liangdabiao/dsh-amazon-image-studio](https://github.com/liangdabiao/dsh-amazon-image-studio) | Turns pasted Amazon listing copy into MAIN+PT01-06 or A+ module plans, assembles English image prompts, generates images one slot at a time via apiz, and writes Amazon synthetic-performer XMP tags locally. | `dsh plugin --profile web add https://github.com/liangdabiao/dsh-amazon-image-studio   (requires dsh >=0.2.1-rc.2 <0.3.0, Node 22+); then open sidebar 「亚马逊图片」 -> Settings, fill the apiz sk- key (or enable apiz CLI auth) before any generation.` | MIT；No npm package (registry lookup for dsh-amazon-image-studio returns 404) and package.json is "private": true, so the git-URL install is the only supported path; generation is hard-blocked without an apiz key or authenticated apiz CLI, and the install command was not executed in this review. |
 
-> 该分类共 **134** 个已核验条目，[查看完整清单 →](docs/categories/media-vision.md)
+> 该分类共 **135** 个已核验条目，[查看完整清单 →](docs/categories/media-vision.md)
 
 ### 网页与浏览器
 
