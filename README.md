@@ -1,8 +1,8 @@
 # awesome-dsh-plugins
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Catalog](https://img.shields.io/badge/catalog-4086-2563eb)
-![Verified](https://img.shields.io/badge/verified-3294-16a34a)
+![Catalog](https://img.shields.io/badge/catalog-4087-2563eb)
+![Verified](https://img.shields.io/badge/verified-3295-16a34a)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
 [English](README.en.md) | **简体中文** | [🌐 网站](https://deepseekharnessplugins.com)
@@ -11,11 +11,11 @@
 
 DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“Everything is a plugin”架构：Profile 组合 Bundle，外部插件通常以 `package.json` 的 `dsh` 字段及 patch 文件声明挂载方式。[1] [2] 因此，本目录中的安装方法和兼容性应在你自己的 DSH 版本上先行验证。
 
-**快照日期：2026-12-27。** 本版主目录收录 **3294 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（4086 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
+**快照日期：2026-12-28。** 本版主目录收录 **3295 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（4087 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
 
 | 导航 | 内容 |
 | --- | --- |
-| [全量聚合目录](#全量聚合目录) | **4086 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
+| [全量聚合目录](#全量聚合目录) | **4087 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
 | [已核验插件目录](#已核验插件目录) | 按 22 个能力分类的已核验可装载扩展（与[网站](https://deepseekharnessplugins.com)同构） |
 | [界面与体验](#界面与体验) · [会话与消息](#会话与消息) · [其他](#其他) · [桌面与应用](#桌面与应用) · [MCP 与协议](#mcp-与协议) · [插件工具](#插件工具) · [Web 界面与前端](#web-界面与前端) · [主题与皮肤](#主题与皮肤) · [安全与鉴权](#安全与鉴权) · [聊天与 IM](#聊天与-im) · [命令行与终端](#命令行与终端) · [语音](#语音) · [清单与资源](#清单与资源) · [用量与计费](#用量与计费) · [Agent、自动化与工作流](#agent自动化与工作流) · [集成与分享](#集成与分享) · [开发者工具](#开发者工具) · [知识与研究](#知识与研究) · [设计、媒体与视觉](#设计媒体与视觉) · [网页与浏览器](#网页与浏览器) · [生态与资源](#生态与资源) · [纯属好玩](#纯属好玩) | 22 个分类锚点 |
 | [官方内置能力](#官方内置能力不是社区插件) | 随 DSH 源码发行的官方运行时构件 |
@@ -42,7 +42,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 导航 | 内容 |
 | --- | --- |
-| [全量聚合目录](#全量聚合目录) | **4086 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
+| [全量聚合目录](#全量聚合目录) | **4087 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
 | 分类目录（完整清单） | [界面与体验](docs/categories/ui-experience.md) · [会话与消息](docs/categories/sessions-messages.md) · [其他](docs/categories/utilities.md) · [桌面与应用](docs/categories/desktop.md) · [MCP 与协议](docs/categories/mcp.md) · [插件工具](docs/categories/plugin-tools.md) · [Web 界面与前端](docs/categories/web-ui.md) · [主题与皮肤](docs/categories/theme.md) · [安全与鉴权](docs/categories/security.md) · [聊天与 IM](docs/categories/chat-im.md) · [命令行与终端](docs/categories/cli.md) · [语音](docs/categories/voice.md) · [清单与资源](docs/categories/lists.md) · [用量与计费](docs/categories/billing.md) · [Agent、自动化与工作流](docs/categories/agents-workflows.md) · [集成与分享](docs/categories/integrations-sharing.md) · [开发者工具](docs/categories/developer-tools.md) · [知识与研究](docs/categories/knowledge-research.md) · [设计、媒体与视觉](docs/categories/media-vision.md) · [网页与浏览器](docs/categories/web-browser.md) · [生态与资源](docs/categories/ecosystem-resources.md) · [纯属好玩](docs/categories/fun.md) |
 | [官方内置能力](#官方内置能力不是社区插件) | 随 DSH 源码发行的官方运行时构件 |
 | [相关项目与观察名单](#相关项目与观察名单不计入主目录) | 相关但并非已核验原生插件的项目 |
@@ -255,6 +255,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 插件 | 能力 | 安装或挂载方式 | 许可 / 风险 |
 | --- | --- | --- | --- |
+| [RIVER233/SpillCue](https://github.com/RIVER233/SpillCue) | Counts Bash output in observe mode without changing model input. Optional previews let an agent retrieve omitted lines from a DSH spill in the same session. | `dsh plugin --profile headless add spillcue@0.6.4` | MIT；Node >=24.9. Tool output can contain secrets. Protect local DSH sessions, spill files and statistics (stored under $DSH_HOME/spillcue). Observe mode still passes full output to the configured model and may incur cost. Author submission via PR #117 whose hand-edited docs were not merged; rows written from primary evidence. |
 | [GooDAnDReaDY/dsh-moa](https://github.com/GooDAnDReaDY/dsh-moa) | Runs parallel proposer models and a judge from /moa, isolates candidate files under .moa, promotes winning files into the workspace and streams costs and history in a web workbench. | `dsh plugin --profile web add @goodandready/dsh-moa; restart DSH and refresh the browser.` | MIT；Large feature surface (README lists 24+ features) and many modules to review; requires a DSH web profile and configured model providers/keys; automatically writes/promotes candidate files into the project root, can run the configured test command and registers a plugin updater route; README claims are author-reported. |
 | [shiker1996/jianzi-editroom](https://github.com/shiker1996/jianzi-editroom) | Add a Jianzi content-workbench sidebar panel and MCP tools to DSH for topic discovery, drafting, typesetting, cover/social-card generation and content calendar review. | In DSH Desktop open Plugins -> Add plugin, enter `jianzi-content-workbench`, install and enable (or `dsh plugin add jianzi-content-workbench`; npm latest 1.1.5). Keep the local Jianzi workbench service running (default http://127.0.0.1:4317) and open a project as the DSH workspace. | MIT；Requires the separate local Jianzi workbench service to be running; patch hardcodes MCP path under `profiles/desktop`, so other DSH profiles need edits. npm latest 1.1.5 is one patch behind repo package.json 1.1.6. Hotspot radar/daily brief need a separately configured workbench model API key; desktop installer is Windows-first. |
 | [wildcrane-ai/wildcrane](https://github.com/wildcrane-ai/wildcrane) | DSH plugin bundle that adds WildCrane MCP tools and goal/task/wildcrane skills so goals can be shaped into WildCrane tasks executed by local coding agents with previews and multi-device review. | `dsh plugin --profile web add -w wildcrane-dsh` then restart `dsh web`; run `/wildcrane` in a DSH chat to sign in and configure project folders/tools. Update with `dsh plugin --profile web add -w wildcrane-dsh@latest` then restart. | Apache-2.0；Hosted WildCrane Cloud, web console and website are closed source; repo synchronizes with a main development repo; plugin state depends on a cloud-connected local Runner that auto-downloads/updates and executes local coding agents; Node >=24 and pnpm >=10.5, macOS/Linux for DSH plugin; task board/review/preview assets sync through cloud while source/agent credentials stay local per README. |
@@ -264,9 +265,8 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 | [angel291592/dsh-myintent](https://github.com/angel291592/dsh-myintent) | Opens a side pane to review and correct recorded goals, scope, constraints, and acceptance checks, then feeds confirmed changes back to the agent. | `dsh plugin --profile <profile> add dsh-myintent@2.0.0` | MIT；Developed/checked against DSH 0.3.0-rc.2/rc.3; README says model behavior is not guaranteed and recorded checks do not execute tests. The optional skills/intent-router skill is a separate .dsh/skills copy or npx skills install, not included in the DSH plugin package. |
 | [angel291592/Intent-Router](https://github.com/angel291592/Intent-Router) | Adds a right-side intent pane, commands, and model tools to track, correct, and verify conversation intent across long sessions. | `dsh plugin --profile <profile> add dsh-intent-router@1.1.0` | MIT；Installs at profile scope (affects all sessions in that profile); package.json declares no explicit peerDependencies, relying on DSH host runtime; repo also contains an unrelated prompt-only Skill not installed by the plugin. |
 | [Dogtiti/dsh-subagent-bridge](https://github.com/Dogtiti/dsh-subagent-bridge) | Delegate tasks to DSH worker sessions from an MCP client (Codex/Claude Code), with task panel, model routing, parallel workers, and git worktrees. | `dsh plugin add dsh-subagent-bridge (or: git clone https://github.com/Dogtiti/dsh-subagent-bridge, then DSH Plugins → Add → pick that directory). Connect Codex with: codex mcp add dsh-bridge --url "$(node -p "require(process.env.HOME+'/.dsh/bridge/endpoint.json').url")"` | MIT；Loopback MCP endpoint grants external local processes the ability to drive DSH agent sessions; review Codex hooks before trusting them, and protect the endpoint token file (~/.dsh/bridge/endpoint.json, mode 0600). |
-| [lukstei/dsh-plugins](https://github.com/lukstei/dsh-plugins) | Turns the DSH web client into a multi-agent workspace for running sessions in parallel, spotting agents needing attention, reviewing commits, handing off sessions, and adding optional automation/logging utilities. | `dsh plugin --profile <web\|desktop> add @lukstei/dsh-client-kanban @lukstei/dsh-client-session-tabs @lukstei/dsh-client-review-git @lukstei/dsh-client-hint-quote @lukstei/dsh-client-notify @lukstei/dsh-client-favicon @lukstei/dsh-session-handoff` | MIT；README pins plugin releases to matching DSH versions (current 0.3.0-rc.2.2) and requires Node 24.22.3 or 26.13.1+; scheduled scripts run in the agent sandbox and should be reviewed. |
 
-> 该分类共 **504** 个已核验条目，[查看完整清单 →](docs/categories/agents-workflows.md)
+> 该分类共 **505** 个已核验条目，[查看完整清单 →](docs/categories/agents-workflows.md)
 
 ### 集成与分享
 
