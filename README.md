@@ -1,8 +1,8 @@
 # awesome-dsh-plugins
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Catalog](https://img.shields.io/badge/catalog-4117-2563eb)
-![Verified](https://img.shields.io/badge/verified-3325-16a34a)
+![Catalog](https://img.shields.io/badge/catalog-4118-2563eb)
+![Verified](https://img.shields.io/badge/verified-3326-16a34a)
 ![License](https://img.shields.io/badge/license-MIT-f59e0b)
 
 [English](README.en.md) | **简体中文** | [🌐 网站](https://deepseekharnessplugins.com)
@@ -11,11 +11,11 @@
 
 DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“Everything is a plugin”架构：Profile 组合 Bundle，外部插件通常以 `package.json` 的 `dsh` 字段及 patch 文件声明挂载方式。[1] [2] 因此，本目录中的安装方法和兼容性应在你自己的 DSH 版本上先行验证。
 
-**快照日期：2026-12-29。** 本版主目录收录 **3325 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（4117 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
+**快照日期：2026-12-30。** 本版主目录收录 **3326 个**经源码或安装清单核验的插件与 Skill，按 22 个能力分类组织（与配套网站 [deepseekharnessplugins.com](https://deepseekharnessplugins.com) 同构）；完整清单已拆分到 [`docs/categories/`](docs/categories/) 的 22 个分类页面。同时提供 **全量聚合目录 [`CATALOG.md`](CATALOG.md)（4118 个仓库）**，合并 GitHub 搜索与多个社区目录去重后得到。**聚合 ≠ 可装载、可兼容、可安全运行**；只有本目录核验子集进入主目录，证据见 [data/verified-plugins.csv](data/verified-plugins.csv) 与 [data/audit-results.csv](data/audit-results.csv)。[3]
 
 | 导航 | 内容 |
 | --- | --- |
-| [全量聚合目录](#全量聚合目录) | **4117 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
+| [全量聚合目录](#全量聚合目录) | **4118 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
 | [已核验插件目录](#已核验插件目录) | 按 22 个能力分类的已核验可装载扩展（与[网站](https://deepseekharnessplugins.com)同构） |
 | [界面与体验](#界面与体验) · [会话与消息](#会话与消息) · [其他](#其他) · [桌面与应用](#桌面与应用) · [MCP 与协议](#mcp-与协议) · [插件工具](#插件工具) · [Web 界面与前端](#web-界面与前端) · [主题与皮肤](#主题与皮肤) · [安全与鉴权](#安全与鉴权) · [聊天与 IM](#聊天与-im) · [命令行与终端](#命令行与终端) · [语音](#语音) · [清单与资源](#清单与资源) · [用量与计费](#用量与计费) · [Agent、自动化与工作流](#agent自动化与工作流) · [集成与分享](#集成与分享) · [开发者工具](#开发者工具) · [知识与研究](#知识与研究) · [设计、媒体与视觉](#设计媒体与视觉) · [网页与浏览器](#网页与浏览器) · [生态与资源](#生态与资源) · [纯属好玩](#纯属好玩) | 22 个分类锚点 |
 | [官方内置能力](#官方内置能力不是社区插件) | 随 DSH 源码发行的官方运行时构件 |
@@ -42,7 +42,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 导航 | 内容 |
 | --- | --- |
-| [全量聚合目录](#全量聚合目录) | **4117 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
+| [全量聚合目录](#全量聚合目录) | **4118 个** DSH 相关仓库的完整聚合（含未审核候选）；[审计日志](data/audit-results.csv) |
 | 分类目录（完整清单） | [界面与体验](docs/categories/ui-experience.md) · [会话与消息](docs/categories/sessions-messages.md) · [其他](docs/categories/utilities.md) · [桌面与应用](docs/categories/desktop.md) · [MCP 与协议](docs/categories/mcp.md) · [插件工具](docs/categories/plugin-tools.md) · [Web 界面与前端](docs/categories/web-ui.md) · [主题与皮肤](docs/categories/theme.md) · [安全与鉴权](docs/categories/security.md) · [聊天与 IM](docs/categories/chat-im.md) · [命令行与终端](docs/categories/cli.md) · [语音](docs/categories/voice.md) · [清单与资源](docs/categories/lists.md) · [用量与计费](docs/categories/billing.md) · [Agent、自动化与工作流](docs/categories/agents-workflows.md) · [集成与分享](docs/categories/integrations-sharing.md) · [开发者工具](docs/categories/developer-tools.md) · [知识与研究](docs/categories/knowledge-research.md) · [设计、媒体与视觉](docs/categories/media-vision.md) · [网页与浏览器](docs/categories/web-browser.md) · [生态与资源](docs/categories/ecosystem-resources.md) · [纯属好玩](docs/categories/fun.md) |
 | [官方内置能力](#官方内置能力不是社区插件) | 随 DSH 源码发行的官方运行时构件 |
 | [相关项目与观察名单](#相关项目与观察名单不计入主目录) | 相关但并非已核验原生插件的项目 |
@@ -281,6 +281,7 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 
 | 插件 | 能力 | 安装或挂载方式 | 许可 / 风险 |
 | --- | --- | --- | --- |
+| [LinXueyuanStdio/dsh-git](https://github.com/LinXueyuanStdio/dsh-git) | Local Git workbench and GitHub remote tabs in the DSH right sidebar: multi-repo picker, Changes/History, stage, line diffs, commit with model-generated messages, sync, and Code/Issues/Pull requests/Actions browsing. | `dsh plugin --profile web add @linxueyuan/dsh-git (npm 1.3.0; requires DSH >=0.2.0-rc.2 <0.5.0 and Node ^24.22.3 \|\| >=26.13.1); restart DSH and hard-refresh the page.` | MIT；Runs local git subprocesses and reads/writes user-selected repositories; GitHub remote tabs and push need a GitHub credential stored in the DSH host credential store (token never enters the browser; /dsh-git/* routes accept loopback only); generated commit messages send the selected diff to the configured DSH model provider; requires DSH >=0.2.0-rc.2 <0.5.0 and Node ^24.22.3 \|\| >=26.13.1. |
 | [gravtide/niu-shell](https://github.com/gravtide/niu-shell) | Run Bash commands on Windows through a managed Niubash runtime with foreground/background jobs and DSH sandbox/approval integration. | `dsh plugin --profile web add dsh-niu-shell` | Apache-2.0；Windows x64 only (os win32/x64; plugin inert on other platforms) and DSH >=0.3.0-rc.1 <0.4.0. On first load it auto-installs pinned Niubash 1.5.8 from GitHub or gh-proxy with SHA256 verification; spill temp files are not auto-cleaned. |
 | [longguanhong0755/dsh-ssh](https://github.com/longguanhong0755/dsh-ssh) | Adds remote devices/workspaces with remote chat, PTY terminal, SFTP file browsing/editing/transfer, port forwarding, and credential-backed SSH/WSL/Docker connections. | `npm i -g @looooong/dsh-ssh && dsh-ssh-install --profile desktop ; fully restart DeepSeek Harness.` | MIT；README states 0.7.0 was published without real-device acceptance (no real SSH host, 8-hour soak, or manual DSH-window validation; split packages unverified). It can install Node/dsh remotely, sync model credentials, and optionally run remote services as root in WSL. |
 | [yanglaofish/dsh-proxy-pro](https://github.com/yanglaofish/dsh-proxy-pro) | Toggle and configure a runtime-wide HTTP proxy for DSH from a conversation header button or settings page, with proxy_status/proxy_set/proxy_test/proxy_config agent tools and per-URL routing diagnostics. | `dsh plugin --profile web add @yanglaofish/dsh-proxy-pro (or add github:yanglaofish/dsh-proxy-pro); then run dsh web and toggle/configure the proxy from the conversation header or Settings → 代理配置.` | MIT；Targets DSH 0.2.x peer ranges (>=0.2.0-rc.2 <0.3.0) and Windows system proxy mode; custom proxy routing changes where all runtime traffic is sent, so only use trusted proxy endpoints. |
@@ -290,9 +291,8 @@ DeepSeek Harness 目前处于 **Developer Preview**。官方采用 Cordis 的“
 | [Phoeky/dsh-llm-detector](https://github.com/Phoeky/dsh-llm-detector) | Detect and rank the likely underlying model for DSH-configured provider routes via an llm_fingerprint tool and sidebar panel. | `DSH Plugins page -> Add plugin -> dsh-llm-detector (or plugin_manager install_bundle with npm package/absolute source dir); published as dsh-llm-detector@1.5.1 on npm` | MIT；Fingerprint output is a calibrated ranking, not proof of identity; screenshot/docs/smoke flow exists but live detection depends on configured routes and consumes tokens. |
 | [YunaAloft/dsh-rtk-workbench](https://github.com/YunaAloft/dsh-rtk-workbench) | Rewrites eligible agent commands through rtk, compresses large tool outputs with recoverable recall, and shows token savings in the composer and /rtk commands. | `dsh plugin --profile web add dsh-rtk-workbench  (then restart the DSH host)` | Apache-2.0；Requires DSH >=0.2.0-0 <0.4.0-0 and Node ^22.19 \|\| >=24. GitHub checkout omits gitignored lib/ and vendor/ (needs build), so install from npm or release tarball; plugin changes commands and tool output presented to the model, though original output is recallable. |
 | [jingyi0605/dsh-more-agents](https://github.com/jingyi0605/dsh-more-agents) | Run/orchestrate external coding agents inside DSH with delegation, persistent terminals, Git/file tools, LAN/encrypted-relay phone access, PeerHost cross-machine agents, encrypted credential injection and Docker cloud desktops. | `dsh plugin --profile web add @jingyi0605/dsh-more-agents` then `dsh web` (pin `@jingyi0605/dsh-more-agents@0.3.0-rc.6` if desired); enable optional modules in Settings → DSH More Agents; uninstall with `dsh plugin --profile web remove @jingyi0605/dsh-more-agents`. | GPL-3.0-or-later；GPL-3.0-or-later; rc prerelease 0.3.0-rc.6 tested on DSH 0.3.0-rc.4; remote/relay/LAN, PeerHost, cloud computer and login protection are opt-in but high privilege; credential vault and persistent terminals touch sensitive local state; package was renamed from @jingyi0605/codingns4dsh and keeps legacy migration/idempotent disable rows for old package. |
-| [nonentity303/dsh-drydock](https://github.com/nonentity303/dsh-drydock) | Lists, configures, updates and transactionally uninstalls DSH plugins, previews updates in isolation, and runs an independent 3081/3082 self-check, rescue and launch toolchain when the web UI will not start. | dsh plugin --profile web add dsh-drydock@1.2.4 ; restart with `dsh web` ; entries: sidebar '插件管理' on http://127.0.0.1:3080 and the engine-independent page http://127.0.0.1:3081/plugins | MIT；GitHub license API reports NOASSERTION while LICENSE and package.json say MIT. Repo renamed from dsh-plugin-manager-pro; nonentity303/dsh-plugin-manager now redirects here (legacy row dropped). README text still pins web install at 1.2.3 while npm latest is 1.2.4 (2026-12-16); next 1.3.0-rc.3 adds DSH 0.3.0-rc.1/rc.2 web support, latest supports 0.1.7-rc.2..<0.3.0-0; desktop channel 1.2.3-desktop.1 keeps the official plugin page; Node >=22.12.0. |
 
-> 该分类共 **452** 个已核验条目，[查看完整清单 →](docs/categories/developer-tools.md)
+> 该分类共 **453** 个已核验条目，[查看完整清单 →](docs/categories/developer-tools.md)
 
 ### 知识与研究
 
