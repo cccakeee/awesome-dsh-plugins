@@ -663,7 +663,6 @@
 - [lhh010/dsh-input-history](https://github.com/lhh010/dsh-input-history) — DSH Web 输入历史插件：Ctrl+Up / Ctrl+Down 像终端一样召回与切换已发送消息，零核心改动 · ⭐4 · BSD-3-Clause · TypeScript ✅
 - [Meredith2328/dsh-sticky-note](https://github.com/Meredith2328/dsh-sticky-note) — 左下角便签：随手记点子/感想/TODO，实时保存到归档目录，清单+悬浮归档 · ⭐4 · MIT · JavaScript ✅
 - [renat3u/dsh-web-archive](https://github.com/renat3u/dsh-web-archive) — 折叠对话当中众多的“无用消息”，例如Think、Bash等 · ⭐4 · TypeScript ✅
-- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — Whale Trail v4.0.1 lets you unlock badges and sea creatures as you chat with your agent, then build a pixel aquarium on the new chat page. · ⭐4 · MIT · TypeScript ✅
 - [Small-tailqwq/dsh-deepcel](https://github.com/Small-tailqwq/dsh-deepcel) — 一款模仿 excel 的 dsh 皮肤 · ⭐4 · TypeScript ✅
 - [chen-001/dsh-chat-width](https://github.com/chen-001/dsh-chat-width) — Adjust the width of dsh's reply. · ⭐3 · BSD-3-Clause · TypeScript ✅
 - [dingyi222666/dsh-session-notification](https://github.com/dingyi222666/dsh-session-notification) — 提供会话完成等四种状态的通知响应，支持浏览器提示和提示词 · ⭐3 · TypeScript ✅
@@ -673,6 +672,7 @@
 - [lehhair/dsh-mobile](https://github.com/lehhair/dsh-mobile) — *no description* · ⭐3 · BSD-3-Clause · TypeScript ✅
 - [Mongfayi/dsh-recall](https://github.com/Mongfayi/dsh-recall) — Message recall (撤回) plugin for the DSH Web UI: one undo button on each user message that removes the turn and everything after it, durably, without reverting… · ⭐3 · MIT · JavaScript ✅
 - [orxz/deepseek-harness-themes](https://github.com/orxz/deepseek-harness-themes) — A collection of UI themes for deepseek-harness. · ⭐3 · MIT · TypeScript ✅
+- [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — Whale Trail v5.0.0 turns new chats into a pixel aquarium. Grow coral by resuming chats across days, attract schools of fish through subagent collaboration an… · ⭐3 · MIT · TypeScript ✅
 - [ZZM-6/dsh-ephemeral-chat](https://github.com/ZZM-6/dsh-ephemeral-chat) — Select text in a DeepSeek Harness conversation and ask an ephemeral side chat with streaming replies and optional message context, without touching the main… · ⭐3 · MIT · JavaScript ✅
 - [0xsline/dsh-spotlight](https://github.com/0xsline/dsh-spotlight) — Keyboard-first command palette for DeepSeek Harness Web · ⭐2 · MIT · TypeScript ✅
 - [ccch1mneyyy/dsh-working-activity](https://github.com/ccch1mneyyy/dsh-working-activity) — DSH 实时模型工作状态行：俏皮思考文案、运行中的工具、回合总结、自我叙述（⏵）— 用于 TUI 提示栏与 Web UI · ⭐2 · MIT · TypeScript ✅
